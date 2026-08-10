@@ -5,9 +5,9 @@ const projects = [
   {
     id: 1,
     title: "Ecommerce Store",
-    description: "Developed a clean, mobile-responsive ecommerce store with a smooth user journey.Includes product listing & detail pages, cart and checkout setup, secure payment integration, and SEO-ready structure — built to convert visitors into customers.",
+    description: "Built a complete, responsive WooCommerce e-commerce store with product listings, product categories, product detail pages, cart, checkout, payment integration, order management, and a user-friendly shopping experience.",
     image: "/projects/project0.png",
-    tags: ["WordPress+WooCommerce"],
+    tags: ["WordPress+WooCommerce","Elementor","RazorPay Integration"],
     demoUrl: "https://ecommerce1.nexgenweb.org/",
 
   },
@@ -16,11 +16,22 @@ const projects = [
     title: "Agency Website",
     description: "Built a modern, mobile-friendly agency website with WordPress, implementing SEO-ready structure, fast loading pages, and scalable content management.",
     image: "/projects/project4.png",
-    tags: ["WordPress"],
+    tags: ["WordPress","Elementor"],
     demoUrl: "https://nexgenweb.org",
   },
+  
   {
-    id: 3,
+  id: 3,
+    title: "Professional Gym Website",
+    description:
+      "Developed a modern, mobile-responsive gym website with a premium fitness-focused UI, featuring WhatsApp integration, enquiry form, call button, Google Maps, photo gallery, trainer and equipment showcases, and membership packages.",
+    image: "/projects/gym.png",
+    tags: ["React","Node.js","WhatsApp Integration","EnquiryForm","Call Button","Google Maps Intergeration"],
+    demoUrl: "https://gym-website-omega-eight.vercel.app/",
+    githubUrl: "https://github.com/Nazeera-syed/elearning--frontend",
+  },
+  {
+    id: 4,
     title: "E-Learning Platform",
     description:
       "An online learning platform with live classes, course management, and student dashboards built using React",
@@ -30,7 +41,7 @@ const projects = [
     githubUrl: "https://github.com/Nazeera-syed/elearning--frontend",
   },
   {
-    id: 4,
+    id: 5,
     title: "Blinkit Clone",
     description: "A grocery delivery web app inspired by Blinkit, built using the MERN stack with Stripe payment integration.",
     image: "/projects/project1.png",

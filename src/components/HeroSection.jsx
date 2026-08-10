@@ -21,10 +21,11 @@ const HeroSection = () => {
             </span>
           </h1>
            <h2 className="text-2xl md:text-3xl font-bold tracking-tight">
-            <span className="opacity-0 animate-fade-in-delay-2"> MERN & WORDPRESS DEVELOPER</span>
+            <span className="opacity-0 animate-fade-in-delay-2"> MERN STACK & WORDPRESS DEVELOPER</span>
            </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-           I build modern, high-performance web applications with React.js,Node.js,and WordPress. Passionate about creating user-friendly designs and scalable solutions.
+            I build modern, responsive web applications and e-commerce solutions using React.js, Node.js, and WordPress.
+Focused on creating user-friendly experiences, scalable solutions, and business-driven websites..
           </p>
 
           <div className="pt-4 opacity-0 animate-fade-in-delay-4">
