@@ -15,7 +15,7 @@ const projects = [
     id: 2,
     title: "Premium RealEstate Builder Website",
     description: "Modern, responsive property website featuring property listings, detailed property showcases, advanced search, enquiry forms, and premium UI/UX.",
-    image: "/projects/real state.png",
+    image: "/projects/real estate.png",
     tags: ["React.js, Vite, Tailwind CSS, Framer Motion, Lucide React, JavaScript."],
     demoUrl: "https://real-estate-project-two-steel.vercel.app/",
 
