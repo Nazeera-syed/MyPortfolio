@@ -4,6 +4,24 @@ import React from 'react';import { ArrowRight, ExternalLink, Github, GithubIcon 
 const projects = [
   {
     id: 1,
+    title: "Event Management Website",
+    description: "A modern, elegant, and responsive event management website featuring services, portfolio, gallery, enquiry form, WhatsApp integration, and premium UI/UX.",
+    image: "/projects/event.png",
+    tags: ["React.js, Vite, Tailwind CSS, Framer Motion, Lucide React, JavaScript."],
+    demoUrl: "https://event-management-website-beryl.vercel.app/",
+
+  },
+  {
+    id: 2,
+    title: "Premium RealEstate Builder Website",
+    description: "Modern, responsive property website featuring property listings, detailed property showcases, advanced search, enquiry forms, and premium UI/UX.",
+    image: "/projects/real state.png",
+    tags: ["React.js, Vite, Tailwind CSS, Framer Motion, Lucide React, JavaScript."],
+    demoUrl: "https://real-estate-project-two-steel.vercel.app/",
+
+  },
+  {
+    id: 3,
     title: "Ecommerce Store",
     description: "Built a complete, responsive WooCommerce e-commerce store with product listings, product categories, product detail pages, cart, checkout, payment integration, order management, and a user-friendly shopping experience.",
     image: "/projects/project0.png",
@@ -12,7 +30,7 @@ const projects = [
 
   },
   {
-  id: 2,
+  id: 4,
     title: "Agency Website",
     description: "Built a modern, mobile-friendly agency website with WordPress, implementing SEO-ready structure, fast loading pages, and scalable content management.",
     image: "/projects/project4.png",
@@ -21,7 +39,7 @@ const projects = [
   },
   
   {
-  id: 3,
+  id: 5,
     title: "Professional Gym Website",
     description:
       "Developed a modern, mobile-responsive gym website with a premium fitness-focused UI, featuring WhatsApp integration, enquiry form, call button, Google Maps, photo gallery, trainer and equipment showcases, and membership packages.",
@@ -31,7 +49,7 @@ const projects = [
     githubUrl: "https://github.com/Nazeera-syed/elearning--frontend",
   },
   {
-    id: 4,
+    id: 6,
     title: "E-Learning Platform",
     description:
       "An online learning platform with live classes, course management, and student dashboards built using React",
@@ -41,7 +59,7 @@ const projects = [
     githubUrl: "https://github.com/Nazeera-syed/elearning--frontend",
   },
   {
-    id: 5,
+    id: 7,
     title: "Blinkit Clone",
     description: "A grocery delivery web app inspired by Blinkit, built using the MERN stack with Stripe payment integration.",
     image: "/projects/project1.png",
