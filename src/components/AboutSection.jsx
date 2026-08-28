@@ -30,8 +30,8 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href="/projects/Syed Nazeera Resume.pdf"
-                download="Syed Nazeera Resume.pdf"
+                href="/projects/SyedNazeera_MERN_Resume.pdf"
+                download="SyedNazeera_MERN_Resume.pdf"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
                 Download CV
